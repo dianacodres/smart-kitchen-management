@@ -131,9 +131,10 @@ My individual contributions to the team project included:
 
 
 ## main interface
-<img width="609" height="687" alt="Screenshot 2026-05-10 at 20 32 52" src="https://github.com/user-attachments/assets/f912931a-8a20-4047-b068-e2c645f0aeb2" />
-<img width="1423" height="883" alt="Screenshot 2026-05-10 at 20 32 40" src="https://github.com/user-attachments/assets/ae5545a9-cc91-41a0-bb2d-1037cc16be71" />
 
+<img width="1435" height="819" alt="Screenshot 2026-05-10 at 20 33 03" src="https://github.com/user-attachments/assets/8128bbcd-e73c-4420-bafd-de7cfebc7366" />
+
+<img width="1418" height="855" alt="Screenshot 2026-05-10 at 20 34 04" src="https://github.com/user-attachments/assets/40d28f79-a548-4d95-8a9c-2a4438c94699" />
 
 # How to run:
 
