@@ -1,10 +1,9 @@
-# Smart Kitchen Equipment Management
+# Smart kitchen equipment management
 
 Java desktop application developed for managing kitchen appliances using Object-Oriented Programming concepts and Java Swing GUI.
 
-## Academic Context
+## academic context
 This project was developed during university coursework for the subject **Object-Oriented Programming (OOP)**.
-
 - Project type: Team project
 - Assignment type: Topic assigned by the professor
 - Development environment: Apache NetBeans IDE
@@ -12,9 +11,7 @@ This project was developed during university coursework for the subject **Object
 
 The application was created collaboratively as part of a practical academic project focused on applying OOP principles in a real desktop application.
 
----
-
-# Project Overview
+# Project vverview
 
 The application allows users to manage different kitchen appliances through a graphical user interface.
 
@@ -34,9 +31,7 @@ The project combines:
 - collections,
 - event-driven programming.
 
----
-
-# Technologies Used
+# Technologies used
 
 - Java
 - Java Swing / JFrame
@@ -46,9 +41,8 @@ The project combines:
 - File Handling
 - Event Handling
 
----
 
-# OOP Concepts Implemented
+# OOP concepts implemented
 
 - Inheritance
 - Encapsulation
@@ -60,11 +54,10 @@ The project combines:
 - Collections (`ArrayList`)
 - Dynamic object handling
 
----
 
-# Application Features
+# Application features
 
-## General Features
+## general features
 - Add kitchen appliances dynamically
 - Store and display equipment in tables
 - Warranty extension calculation
@@ -73,9 +66,9 @@ The project combines:
 - Input validation
 - Dynamic GUI updates
 
----
 
-# Appliance Types
+
+# Appliance types
 
 ## Aragaz (Stove)
 Implemented with:
@@ -94,9 +87,9 @@ Implemented with:
 - installation type,
 - warranty calculation logic.
 
----
 
-# GUI Features
+
+# GUI features
 
 The application includes a Java Swing graphical interface with:
 - forms for data input,
@@ -108,13 +101,12 @@ The application includes a Java Swing graphical interface with:
 - total warranty display,
 - total payment calculation.
 
----
 
-# My Contributions
+# My contributions
 
 My individual contributions to the team project included:
 
-## Backend Development
+## Backend development
 - Implementation of the `Aragaz` class
 - Implementation of the `PlitaElectrica` class
 - Constructors and copy constructors
@@ -122,7 +114,7 @@ My individual contributions to the team project included:
 - Warranty extension cost calculations
 - Getters and object logic
 
-## GUI Development
+## GUI development
 - Swing/JFrame interface integration
 - Equipment registration functionality
 - Delete equipment functionality
@@ -132,29 +124,24 @@ My individual contributions to the team project included:
 - Input validation and error handling
 - Event handling implementation
 
-## Additional Logic
+## additional logic
 - Appliance filtering methods
 - Data management using `ArrayList`
 - User interaction handling
 
----
 
-# Screenshots
+## main interface
+<img width="609" height="687" alt="Screenshot 2026-05-10 at 20 32 52" src="https://github.com/user-attachments/assets/f912931a-8a20-4047-b068-e2c645f0aeb2" />
+<img width="1423" height="883" alt="Screenshot 2026-05-10 at 20 32 40" src="https://github.com/user-attachments/assets/ae5545a9-cc91-41a0-bb2d-1037cc16be71" />
 
-## Main Interface
-(Add screenshots here)
 
----
-
-# How to Run
+# How to run:
 
 1. Open the project in Apache NetBeans IDE
 2. Build the project
 3. Run the main GUI class:
-   - `GUIDIANA.java`
+   - "GUIDIANA.java"
 
----
-
-# Educational Purpose
+# Educational purpose
 
 This project was developed strictly for educational purposes as part of university coursework for the Object-Oriented Programming discipline.
