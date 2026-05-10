@@ -1,0 +1,10 @@
+Electrolux;ComboX 500;1999.99;120.0;12;digital
+Arctic;ComboLite;1099.5;90.0;8;mechanic
+Beko;FamilyPro;1599.0;110.0;10;digital
+Bosch;AllInOne;2299.9;140.0;14;touch
+LG;DualZone;1799.0;125.0;11;digital
+Samsung;TwinCool;1899.99;130.0;12;touch
+Whirlpool;EcoCombo;1499.99;100.0;9;mechanic
+Heinner;ComboMini;899.99;80.0;6;mechanic
+Gorenje;SmartCombo;1699.0;120.0;10;digital
+Siemens;ProCombo;2499.0;150.0;16;touch

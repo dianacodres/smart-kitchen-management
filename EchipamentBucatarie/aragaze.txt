@@ -1,0 +1,20 @@
+Aragaz (EchipamentBucatarie (marca='Beko', model='seria 2019', pret=1500.5, consum= 240, garantieExtinsa=true'), tipCuptor='gaz', areCuptor='true, tempMax='250', material='inox', are Timer='false')
+Cost extindere garantie: 225.075 lei
+Aragaz (EchipamentBucatarie (marca='Arctic', model='seria 2020', pret=1600.5, consum= 242, garantieExtinsa=false'), tipCuptor='electric', areCuptor='false, tempMax='255', material='sticla neagra', are Timer='true')
+Cost extindere garantie: 192.06 lei
+Aragaz (EchipamentBucatarie (marca='Whirlpool', model='seria 2021', pret=1700.5, consum= 244, garantieExtinsa=true'), tipCuptor='gaz', areCuptor='false, tempMax='260', material='inox', are Timer='false')
+Cost extindere garantie: 204.06 lei
+Aragaz (EchipamentBucatarie (marca='Electrolux', model='seria 2022', pret=1800.5, consum= 246, garantieExtinsa=false'), tipCuptor='electric', areCuptor='true, tempMax='265', material='sticla neagra', are Timer='true')
+Cost extindere garantie: 270.075 lei
+Aragaz (EchipamentBucatarie (marca='Bosch', model='seria 2023', pret=1900.5, consum= 248, garantieExtinsa=true'), tipCuptor='gaz', areCuptor='false, tempMax='270', material='inox', are Timer='false')
+Cost extindere garantie: 228.06 lei
+Aragaz (EchipamentBucatarie (marca='Beko', model='seria 2024', pret=2000.5, consum= 250, garantieExtinsa=false'), tipCuptor='electric', areCuptor='false, tempMax='275', material='sticla neagra', are Timer='true')
+Cost extindere garantie: 240.06 lei
+Aragaz (EchipamentBucatarie (marca='Arctic', model='seria 2025', pret=2100.5, consum= 252, garantieExtinsa=true'), tipCuptor='gaz', areCuptor='true, tempMax='280', material='inox', are Timer='false')
+Cost extindere garantie: 315.075 lei
+Aragaz (EchipamentBucatarie (marca='Whirlpool', model='seria 2026', pret=2200.5, consum= 254, garantieExtinsa=false'), tipCuptor='electric', areCuptor='false, tempMax='285', material='sticla neagra', are Timer='true')
+Cost extindere garantie: 264.06 lei
+Aragaz (EchipamentBucatarie (marca='Electrolux', model='seria 2027', pret=2300.5, consum= 256, garantieExtinsa=true'), tipCuptor='gaz', areCuptor='false, tempMax='290', material='inox', are Timer='false')
+Cost extindere garantie: 276.06 lei
+Aragaz (EchipamentBucatarie (marca='Bosch', model='seria 2028', pret=2400.5, consum= 258, garantieExtinsa=false'), tipCuptor='electric', areCuptor='true, tempMax='295', material='sticla neagra', are Timer='true')
+Cost extindere garantie: 360.075 lei

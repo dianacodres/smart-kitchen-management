@@ -1,0 +1,160 @@
+# Smart Kitchen Equipment Management
+
+Java desktop application developed for managing kitchen appliances using Object-Oriented Programming concepts and Java Swing GUI.
+
+## Academic Context
+This project was developed during university coursework for the subject **Object-Oriented Programming (OOP)**.
+
+- Project type: Team project
+- Assignment type: Topic assigned by the professor
+- Development environment: Apache NetBeans IDE
+- Programming language: Java
+
+The application was created collaboratively as part of a practical academic project focused on applying OOP principles in a real desktop application.
+
+---
+
+# Project Overview
+
+The application allows users to manage different kitchen appliances through a graphical user interface.
+
+Users can:
+- register appliances,
+- visualize equipment in a table,
+- calculate warranty extension costs,
+- compute total payment,
+- remove entries,
+- validate input data,
+- interact dynamically with different appliance types.
+
+The project combines:
+- Object-Oriented Programming,
+- inheritance and polymorphism,
+- GUI development using Java Swing,
+- collections,
+- event-driven programming.
+
+---
+
+# Technologies Used
+
+- Java
+- Java Swing / JFrame
+- Apache NetBeans IDE
+- Object-Oriented Programming
+- ArrayList Collections
+- File Handling
+- Event Handling
+
+---
+
+# OOP Concepts Implemented
+
+- Inheritance
+- Encapsulation
+- Constructor overloading
+- Copy constructors
+- Method overriding
+- Polymorphism
+- Abstract methods
+- Collections (`ArrayList`)
+- Dynamic object handling
+
+---
+
+# Application Features
+
+## General Features
+- Add kitchen appliances dynamically
+- Store and display equipment in tables
+- Warranty extension calculation
+- Total payment calculation
+- Delete selected entries
+- Input validation
+- Dynamic GUI updates
+
+---
+
+# Appliance Types
+
+## Aragaz (Stove)
+Implemented with:
+- maximum temperature,
+- oven type,
+- material,
+- timer support,
+- warranty calculation logic.
+
+## Plita Electrica (Electric Cooktop)
+Implemented with:
+- number of heating zones,
+- cooktop type,
+- child protection,
+- color,
+- installation type,
+- warranty calculation logic.
+
+---
+
+# GUI Features
+
+The application includes a Java Swing graphical interface with:
+- forms for data input,
+- combo boxes,
+- buttons,
+- dynamic panels,
+- JTable integration,
+- validation messages,
+- total warranty display,
+- total payment calculation.
+
+---
+
+# My Contributions
+
+My individual contributions to the team project included:
+
+## Backend Development
+- Implementation of the `Aragaz` class
+- Implementation of the `PlitaElectrica` class
+- Constructors and copy constructors
+- `toString()` implementations
+- Warranty extension cost calculations
+- Getters and object logic
+
+## GUI Development
+- Swing/JFrame interface integration
+- Equipment registration functionality
+- Delete equipment functionality
+- Total payment calculation
+- Warranty total updates
+- Dynamic table updates
+- Input validation and error handling
+- Event handling implementation
+
+## Additional Logic
+- Appliance filtering methods
+- Data management using `ArrayList`
+- User interaction handling
+
+---
+
+# Screenshots
+
+## Main Interface
+(Add screenshots here)
+
+---
+
+# How to Run
+
+1. Open the project in Apache NetBeans IDE
+2. Build the project
+3. Run the main GUI class:
+   - `GUIDIANA.java`
+
+---
+
+# Educational Purpose
+
+This project was developed strictly for educational purposes as part of university coursework for the Object-Oriented Programming discipline.

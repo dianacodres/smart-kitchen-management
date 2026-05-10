@@ -1,0 +1,20 @@
+PlitaElectrica (EchipamentBucatarie (marca='Samsung', model='seria 100', pret=1100.5, consum= 170, garantieExtinsa=false'), nrZone=4, tipPlita='inductie', protectieCopii=true, culoare= 'negru', tip montaj= 'incorporabila')
+Cost extindere garantie: 220.10000000000002 lei
+PlitaElectrica (EchipamentBucatarie (marca='Bosch', model='seria 101', pret=1190.5, consum= 172, garantieExtinsa=true'), nrZone=4, tipPlita='mixta', protectieCopii=false, culoare= 'alb', tip montaj= 'incorporabila')
+Cost extindere garantie: 142.85999999999999 lei
+PlitaElectrica (EchipamentBucatarie (marca='Electrolux', model='seria 102', pret=1280.5, consum= 174, garantieExtinsa=false'), nrZone=4, tipPlita='inductie', protectieCopii=false, culoare= 'gri', tip montaj= 'incorporabila')
+Cost extindere garantie: 153.66 lei
+PlitaElectrica (EchipamentBucatarie (marca='Whirlpool', model='seria 103', pret=1370.5, consum= 176, garantieExtinsa=true'), nrZone=4, tipPlita='mixta', protectieCopii=true, culoare= 'negru', tip montaj= 'incorporabila')
+Cost extindere garantie: 274.1 lei
+PlitaElectrica (EchipamentBucatarie (marca='Gorenje', model='seria 104', pret=1460.5, consum= 178, garantieExtinsa=false'), nrZone=4, tipPlita='inductie', protectieCopii=false, culoare= 'alb', tip montaj= 'incorporabila')
+Cost extindere garantie: 175.26 lei
+PlitaElectrica (EchipamentBucatarie (marca='Samsung', model='seria 105', pret=1550.5, consum= 180, garantieExtinsa=true'), nrZone=4, tipPlita='mixta', protectieCopii=false, culoare= 'gri', tip montaj= 'incorporabila')
+Cost extindere garantie: 186.06 lei
+PlitaElectrica (EchipamentBucatarie (marca='Bosch', model='seria 106', pret=1640.5, consum= 182, garantieExtinsa=false'), nrZone=4, tipPlita='inductie', protectieCopii=true, culoare= 'negru', tip montaj= 'incorporabila')
+Cost extindere garantie: 328.1 lei
+PlitaElectrica (EchipamentBucatarie (marca='Electrolux', model='seria 107', pret=1730.5, consum= 184, garantieExtinsa=true'), nrZone=4, tipPlita='mixta', protectieCopii=false, culoare= 'alb', tip montaj= 'incorporabila')
+Cost extindere garantie: 207.66 lei
+PlitaElectrica (EchipamentBucatarie (marca='Whirlpool', model='seria 108', pret=1820.5, consum= 186, garantieExtinsa=false'), nrZone=4, tipPlita='inductie', protectieCopii=false, culoare= 'gri', tip montaj= 'incorporabila')
+Cost extindere garantie: 218.45999999999998 lei
+PlitaElectrica (EchipamentBucatarie (marca='Gorenje', model='seria 109', pret=1910.5, consum= 188, garantieExtinsa=true'), nrZone=4, tipPlita='mixta', protectieCopii=true, culoare= 'negru', tip montaj= 'incorporabila')
+Cost extindere garantie: 382.1 lei

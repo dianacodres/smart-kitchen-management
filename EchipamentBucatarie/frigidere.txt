@@ -1,0 +1,10 @@
+Arctic;F100;899.99;250.0;3;false
+Beko;B-Home 200;749.5;210.0;3;true
+Bosch;Serie4;1599.0;345.0;5;true
+Samsung;CoolPlus;1399.9;300.0;4;true
+LG;FreshHome;1199.0;280.0;4;false
+Whirlpool;SmartFridge;1699.99;370.0;6;true
+Heinner;H-Classic;599.99;190.0;2;false
+Gorenje;EcoLine;799.9;230.0;3;false
+Indesit;SimpleCool;699.0;220.0;3;false
+Siemens;IQ500;1899.0;400.0;6;true

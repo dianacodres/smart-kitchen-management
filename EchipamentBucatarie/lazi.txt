@@ -1,0 +1,80 @@
+Ladă Frigorifică:
+EchipamentBucatarie (marca='Beko', model='L500', pret=1399.99, consum= 180, garantieExtinsa=true')
+ - Capacitate: 300 litri
+ - Are roți pentru transport: Da
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Activată
+
+--------------------------
+Ladă Frigorifică:
+EchipamentBucatarie (marca='Arctic', model='L450', pret=1299.9, consum= 170, garantieExtinsa=false')
+ - Capacitate: 250 litri
+ - Are roți pentru transport: Nu
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Dezactivată
+
+--------------------------
+Ladă Frigorifică:
+EchipamentBucatarie (marca='Samsung', model='ChestPro300', pret=1599.5, consum= 200, garantieExtinsa=true')
+ - Capacitate: 350 litri
+ - Are roți pentru transport: Da
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Activată
+
+--------------------------
+Ladă Frigorifică:
+EchipamentBucatarie (marca='Whirlpool', model='FreezeBox', pret=1499.99, consum= 190, garantieExtinsa=true')
+ - Capacitate: 320 litri
+ - Are roți pentru transport: Nu
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Activată
+
+--------------------------
+Ladă Frigorifică:
+EchipamentBucatarie (marca='LG', model='CoolChest', pret=1799.0, consum= 210, garantieExtinsa=true')
+ - Capacitate: 400 litri
+ - Are roți pentru transport: Da
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Activată
+
+--------------------------
+Ladă Frigorifică:
+EchipamentBucatarie (marca='Electrolux', model='Box250', pret=1199.5, consum= 160, garantieExtinsa=false')
+ - Capacitate: 230 litri
+ - Are roți pentru transport: Nu
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Dezactivată
+
+--------------------------
+Ladă Frigorifică:
+EchipamentBucatarie (marca='Bosch', model='MaxFreeze', pret=1999.99, consum= 230, garantieExtinsa=true')
+ - Capacitate: 420 litri
+ - Are roți pentru transport: Da
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Activată
+
+--------------------------
+Ladă Frigorifică:
+EchipamentBucatarie (marca='Heinner', model='HF150', pret=799.99, consum= 120, garantieExtinsa=false')
+ - Capacitate: 150 litri
+ - Are roți pentru transport: Nu
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Dezactivată
+
+--------------------------
+Ladă Frigorifică:
+EchipamentBucatarie (marca='Gorenje', model='IceBox', pret=1099.9, consum= 140, garantieExtinsa=false')
+ - Capacitate: 200 litri
+ - Are roți pentru transport: Da
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Dezactivată
+
+--------------------------
+Ladă Frigorifică:
+EchipamentBucatarie (marca='Sharp', model='BigCool', pret=1699.0, consum= 195, garantieExtinsa=true')
+ - Capacitate: 360 litri
+ - Are roți pentru transport: Da
+ - Tip deschidere: orizontală
+ - Funcție de congelare rapidă: Activată
+
+--------------------------

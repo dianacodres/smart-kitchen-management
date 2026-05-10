@@ -1,0 +1,80 @@
+Congelator:
+EchipamentBucatarie (marca='Arctic', model='CF100', pret=899.99, consum= 150, garantieExtinsa=false')
+ - Capacitate: 180.0 litri
+ - Număr compartimente: 4
+ - Sistem No Frost: Nu
+ - Temperatura minimă: -18.0 °C
+
+--------------------------
+Congelator:
+EchipamentBucatarie (marca='Beko', model='CF200', pret=999.5, consum= 160, garantieExtinsa=true')
+ - Capacitate: 200.0 litri
+ - Număr compartimente: 5
+ - Sistem No Frost: Da
+ - Temperatura minimă: -20.0 °C
+
+--------------------------
+Congelator:
+EchipamentBucatarie (marca='Samsung', model='IcePro300', pret=1399.99, consum= 180, garantieExtinsa=true')
+ - Capacitate: 250.0 litri
+ - Număr compartimente: 6
+ - Sistem No Frost: Da
+ - Temperatura minimă: -22.0 °C
+
+--------------------------
+Congelator:
+EchipamentBucatarie (marca='LG', model='FreezeMaster', pret=1599.0, consum= 200, garantieExtinsa=false')
+ - Capacitate: 260.0 litri
+ - Număr compartimente: 5
+ - Sistem No Frost: Da
+ - Temperatura minimă: -24.0 °C
+
+--------------------------
+Congelator:
+EchipamentBucatarie (marca='Whirlpool', model='DeepCool', pret=1199.49, consum= 170, garantieExtinsa=false')
+ - Capacitate: 190.0 litri
+ - Număr compartimente: 4
+ - Sistem No Frost: Nu
+ - Temperatura minimă: -18.0 °C
+
+--------------------------
+Congelator:
+EchipamentBucatarie (marca='Electrolux', model='FrostGuard', pret=1499.99, consum= 190, garantieExtinsa=true')
+ - Capacitate: 230.0 litri
+ - Număr compartimente: 7
+ - Sistem No Frost: Da
+ - Temperatura minimă: -23.0 °C
+
+--------------------------
+Congelator:
+EchipamentBucatarie (marca='Bosch', model='XFreezer', pret=1799.0, consum= 210, garantieExtinsa=true')
+ - Capacitate: 280.0 litri
+ - Număr compartimente: 8
+ - Sistem No Frost: Da
+ - Temperatura minimă: -25.0 °C
+
+--------------------------
+Congelator:
+EchipamentBucatarie (marca='Heinner', model='CoolBox', pret=749.99, consum= 130, garantieExtinsa=false')
+ - Capacitate: 150.0 litri
+ - Număr compartimente: 3
+ - Sistem No Frost: Nu
+ - Temperatura minimă: -16.0 °C
+
+--------------------------
+Congelator:
+EchipamentBucatarie (marca='Gorenje', model='IceLine', pret=999.0, consum= 155, garantieExtinsa=false')
+ - Capacitate: 200.0 litri
+ - Număr compartimente: 4
+ - Sistem No Frost: Nu
+ - Temperatura minimă: -18.0 °C
+
+--------------------------
+Congelator:
+EchipamentBucatarie (marca='Sharp', model='FreezeX', pret=1299.99, consum= 165, garantieExtinsa=true')
+ - Capacitate: 220.0 litri
+ - Număr compartimente: 5
+ - Sistem No Frost: Da
+ - Temperatura minimă: -21.0 °C
+
+--------------------------
